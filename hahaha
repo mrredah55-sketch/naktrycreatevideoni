@@ -1,0 +1,11 @@
+project editor/
+├── naktrycreatevideoni/   (repo yang di-clone)
+├── raw footage/
+├── reference/
+├── export/
+├── src/
+│   ├── index.ts
+│   ├── Root.tsx
+│   └── Intro.tsx
+├── remotion.config.ts
+└── package.json
